@@ -94,6 +94,12 @@ confirms `9.1.47`. Apple's A3122 case archive also says 9B47 and contains
 a different SuperBinary. Both manifests name `AirPods3,4`, so the build
 label and product type alone cannot distinguish the two downloads.
 
+When the primary reports A3065, Calvados queries the
+[A3064 earbud catalog](https://mesu.apple.com/assets/com_apple_MobileAsset_UARP_A3064/com_apple_MobileAsset_UARP_A3064.xml)
+directly. The offline test covers catalog selection and package validation
+with the original 9B47 archive. A transfer and a running-version readback
+on A3065 hardware remain unverified.
+
 ## Calvados (controller side)
 
 `protocol::{uarp, superbinary, update}` and the engine (AGENTS.md has the
